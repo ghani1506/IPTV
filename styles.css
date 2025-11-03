@@ -1,0 +1,16 @@
+html, body { margin:0; padding:0; font:16px/1.4 system-ui, -apple-system, Segoe UI, Roboto, Arial; background:#0b1a2b; color:#e7f0ff; }
+header { padding:20px 16px; text-align:center; background:#0f2640; box-shadow: inset 0 -1px #123; }
+h1 { margin:0 0 6px; font-size:22px; }
+.desc { opacity:0.85; font-size:14px; }
+main { max-width:960px; margin:16px auto; padding:0 12px; }
+.controls { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-bottom:8px; }
+label { opacity:0.9; }
+select, input, button { background:#0f2640; color:#e7f0ff; border:1px solid #234; border-radius:8px; padding:8px 10px; }
+button { cursor:pointer; }
+.status { margin-left:8px; font-size:13px; opacity:0.8; }
+.custom { display:flex; gap:8px; margin:10px 0 14px; }
+.player { background:#000; border-radius:12px; overflow:hidden; box-shadow:0 10px 30px #0008; }
+video { width:100%; height:auto; display:block; background:#000; }
+footer { text-align:center; padding:14px; font-size:13px; opacity:0.7; }
+details { margin-top:12px; }
+a { color:#89c6ff; }

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Apple Sample Stream (HLS demo)",
+    "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_fmp4/master.m3u8",
+    "country": "Demo",
+    "note": "Official Apple HLS demo stream"
+  },
+  {
+    "name": "Big Buck Bunny (Test)",
+    "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+    "country": "Demo",
+    "note": "Public test content from Mux"
+  },
+  {
+    "name": "DW (English) \u2014 Deutsche Welle",
+    "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
+    "country": "International",
+    "note": "DW English live stream (subject to region/CORS)"
+  },
+  {
+    "name": "Euronews (World) \u2014 Wurl",
+    "url": "https://euronews-euronews-world-1-eu.rakuten.wurl.tv/playlist.m3u8",
+    "country": "International",
+    "note": "Euronews via Wurl (ad-supported)"
+  },
+  {
+    "name": "NASA TV (Media) \u2014 YouTube fallback link (requires copy of direct HLS)",
+    "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/gear1/prog_index.m3u8",
+    "country": "USA",
+    "note": "Placeholder HLS (replace with NASA m3u8 when available)"
+  }
+]

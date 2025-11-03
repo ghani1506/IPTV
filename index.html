@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ghani IPTV — GitHub Pages</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>📺 Ghani IPTV</h1>
+    <div class="desc">Select a channel from the dropdown or paste your own <code>.m3u8</code> URL.</div>
+  </header>
+
+  <main>
+    <div class="controls">
+      <label for="channel">Channel</label>
+      <select id="channel"></select>
+      <button id="playBtn" aria-label="Play">▶︎ Play</button>
+      <button id="stopBtn" aria-label="Stop">■ Stop</button>
+      <span id="status" class="status">Ready</span>
+    </div>
+
+    <div class="custom">
+      <input id="customUrl" type="url" placeholder="Paste HLS URL (.m3u8) here" />
+      <button id="loadCustom">Load URL</button>
+    </div>
+
+    <div class="player">
+      <video id="video" controls playsinline></video>
+    </div>
+
+    <details class="tips">
+      <summary>How to add your own channel list (.m3u / .m3u8)</summary>
+      <div>
+        Put your URL into the input above, or replace <code>channels.json</code> with your own list.<br />
+        Only use streams you are legally entitled to use. Some streams block cross‑origin access (CORS) or are region‑locked.
+      </div>
+    </details>
+  </main>
+
+  <footer>Made by Ghani • Runs on GitHub Pages • Uses <a href="https://github.com/video-dev/hls.js/" target="_blank" rel="noreferrer">hls.js</a></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+  <script src="app.js"></script>
+</body>
+</html>
